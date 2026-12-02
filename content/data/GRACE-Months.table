@@ -1,5 +1,5 @@
 <table class="tooltip">
-<thead title="Table last modified 2026-11-13">
+<thead title="Table last modified 2026-12-02">
 <tr>
 	<th style="text-align:center">Month</th>
 	<th style="text-align:center">Date</th>
@@ -6479,7 +6479,11 @@
 			<img class="lfs" width="80%" data-path="images/GFZ-RL06-295.jpg">
 		</span>
 	</td>
-	<td class="tooltip__missing" style="text-align:center">**missing**</td>
+	<td class="tooltip" style="text-align:center">2026_182&ndash;2026_212
+		<span class="tooltip">
+			<img class="lfs" width="80%" data-path="images/GSFC-rl06v2.0-295.jpg">
+		</span>
+	</td>
 	<td class="tooltip" style="text-align:center">2026_182&ndash;2026_212
 		<span class="tooltip">
 			<img class="lfs" width="80%" data-path="images/JPL-RL06-295.jpg">
@@ -6499,7 +6503,11 @@
 			<img class="lfs" width="80%" data-path="images/GFZ-RL06-296.jpg">
 		</span>
 	</td>
-	<td class="tooltip__missing" style="text-align:center">**missing**</td>
+	<td class="tooltip" style="text-align:center">2026_213&ndash;2026_243
+		<span class="tooltip">
+			<img class="lfs" width="80%" data-path="images/GSFC-rl06v2.0-296.jpg">
+		</span>
+	</td>
 	<td class="tooltip" style="text-align:center">2026_213&ndash;2026_243
 		<span class="tooltip">
 			<img class="lfs" width="80%" data-path="images/JPL-RL06-296.jpg">
@@ -6519,7 +6527,11 @@
 			<img class="lfs" width="80%" data-path="images/GFZ-RL06-297.jpg">
 		</span>
 	</td>
-	<td class="tooltip__missing" style="text-align:center">**missing**</td>
+	<td class="tooltip" style="text-align:center">2026_244&ndash;2026_273
+		<span class="tooltip">
+			<img class="lfs" width="80%" data-path="images/GSFC-rl06v2.0-297.jpg">
+		</span>
+	</td>
 	<td class="tooltip" style="text-align:center">2026_244&ndash;2026_273
 		<span class="tooltip">
 			<img class="lfs" width="80%" data-path="images/JPL-RL06-297.jpg">
