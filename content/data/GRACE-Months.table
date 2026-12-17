@@ -1,5 +1,5 @@
 <table class="tooltip">
-<thead title="Table last modified 2026-12-15">
+<thead title="Table last modified 2026-12-17">
 <tr>
 	<th style="text-align:center">Month</th>
 	<th style="text-align:center">Date</th>
@@ -6552,7 +6552,11 @@
 		</span>
 	</td>
 	<td class="tooltip__missing" style="text-align:center">**missing**</td>
-	<td class="tooltip__missing" style="text-align:center">**missing**</td>
+	<td class="tooltip" style="text-align:center">2026_274&ndash;2026_304
+		<span class="tooltip">
+			<img class="lfs" width="80%" data-path="images/JPL-RL06-298.jpg">
+		</span>
+	</td>
 </tr>
 </tbody>
 </table>
